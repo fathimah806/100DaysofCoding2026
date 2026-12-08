@@ -1,4 +1,4 @@
-public class Fibonacci {
+public class Day98 {
 
     static int fibonacci(int n) {
         if (n <= 1) {
