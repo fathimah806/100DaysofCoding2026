@@ -8,7 +8,7 @@ public class Day100 {
         char e = 'P';
         boolean f = true;
         long g = 2026008;
-        int h = 1;
+        short h = 1000;
         byte i = 20;
 
         System.out.println(a);
@@ -20,6 +20,7 @@ public class Day100 {
         System.out.println(g);
         System.out.println(h);
         System.out.println(i);
+    
         
     }
 }
